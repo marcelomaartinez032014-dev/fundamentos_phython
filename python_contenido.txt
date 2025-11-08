@@ -1,0 +1,17 @@
+- Variables
+- Operadores de comparacion
+- Operadores matematicos
+- Estructuras de control
+       -Condicionales
+       - Bucles
+          -Ciclos finitos (ciclo for)
+          -Ciclos infinitos(ciclo while)
+        - funciones
+    -Estructuras de datos
+        -Strings
+        -listas
+        -tuplas
+        -diccionarios
+        -numeros enteros (int)
+        -numeros decimales (float)
+        -booleanos
